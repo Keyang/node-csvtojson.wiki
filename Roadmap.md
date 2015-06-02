@@ -23,3 +23,4 @@ I'd like to spend time tackling the following things
 Some nice to have things
 
 * Setup a dev/stable release cycle. Maybe n.m.even is stable and n.m.odd is dev release. Setup npm to default to even releases.
+* Parallel support. Add engine support to spawn subprocesses of node and marge output into single json file.
