@@ -1,4 +1,6 @@
-## Dependency Graph. Generate by installing graphviz and ensuring the bin dir is in your path. From there run the following
+## Dependency Graph. 
+
+Generate by installing graphviz and ensuring the bin dir is in your path. From there run the following
 
 `madge -x "node_modules|util|stream|os|assert|fs|http" -i graph.png ./`
 
