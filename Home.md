@@ -17,6 +17,8 @@ I'd like to spend time tackling the following things
 * Implement promise support. There is a lot of callbacks that could be reduced with promises and gain try catch safety.
 * <table/>tojson implement a parser for html table objects lots of possibilities here. Can use a data-xxx attribute for types etc...
 
+***
+
 ### Misc...
 Some nice to have things
 
