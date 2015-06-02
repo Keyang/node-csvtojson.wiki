@@ -1,4 +1,5 @@
-### Automation, Automation, Automation. On the road map we should plan to automate the following tasks.
+### Automation, Automation, Automation. 
+On the road map we should plan to automate the following tasks.
 
 * ~~Lint source files.~~
 * Build script to minify code base.
