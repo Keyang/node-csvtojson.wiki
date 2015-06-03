@@ -5,7 +5,6 @@ Generate by installing graphviz and ensuring the bin dir is in your path. From t
 `madge -x "node_modules|util|stream|os|assert|fs|http" -i graph.png ./`
 
 ### Version 0.3.22 dependency graphs. 
-
+![dependencies](http://i.imgur.com/RLu8UCU.png)
 ![dependencies](http://i.imgur.com/GrgWuiK.png)
-
 ![dependencies](http://i.imgur.com/wK6bqYE.png)
