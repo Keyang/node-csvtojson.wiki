@@ -1,0 +1,23 @@
+{
+  "name": "node-csvtojson.wiki",
+  "version": "1.0.0",
+  "description": "wiki",
+  "main": "compileDependencies.js",
+  "dependencies": {
+    "markdown-include": "^0.3.2"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Keyang/node-csvtojson.wiki.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Keyang/node-csvtojson.wiki/issues"
+  },
+  "homepage": "https://github.com/Keyang/node-csvtojson.wiki"
+}
