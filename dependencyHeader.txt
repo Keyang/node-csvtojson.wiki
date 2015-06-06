@@ -1,7 +1,13 @@
 ## Dependency Graph. Newest at top of page
 
-Generate by installing graphviz and ensuring the bin dir is in your path. From there run the following
+Generate manually by installing graphviz and ensuring the bin dir is in your path. From there run the following
 
 `madge -x "node_modules|util|stream|os|assert|fs|http" -i graph.png ./`
+
+Or with all dependencies installed run
+
+`grunt wiki`
+
+and push the changes in the wiki repository
 
 ### Version 0.3.22 dependency graphs.
